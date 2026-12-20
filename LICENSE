@@ -1,4 +1,4 @@
-MIT gjelder mortelils egen kode i bygg.py og patch.py, også når patch.py
+MIT gjelder mortelils egen kode i bygg.py, patch.py og språkvelgerens .py- og .uc-filer, også når patch.py
 ligger i en pyz-fil. Se LICENSES/MIT.txt.
 
 CC0 1.0 Universal gjelder mortelils egne rettigheter i oversettelsesbidrag,

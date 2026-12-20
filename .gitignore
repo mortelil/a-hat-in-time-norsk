@@ -22,3 +22,10 @@
 __pycache__/
 dist/
 original/
+!/sprakvalg/
+!/sprakvalg/NorskBokmal.uc
+!/sprakvalg/TEST.md
+!/sprakvalg/bygg_sprak.py
+!/sprakvalg/test.py
+!/sprakvalg/tillegg.json
+!/sprakvalg/velg.py
