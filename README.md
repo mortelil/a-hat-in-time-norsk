@@ -1,20 +1,28 @@
 # A Hat in Time på norsk
 
-**[Last ned norsk bokmål (ZIP)](https://github.com/mortelil/a-hat-in-time-norsk/releases/download/v0.2.0/a-hat-in-time-norsk-v0.2.0.zip)** · [Installasjonsveiledning](sprakvalg/TEST.md) · [Alle spill](https://github.com/mortelil/spill-pa-norsk)
+**[Installer via Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3859822237)** · [Alle spill på norsk](https://github.com/mortelil/spill-pa-norsk)
 
-Les dialog, dagbok og menyer på bokmål. Du velger språk i en egen starter utenfor spillet.
+Les dialog, dagbok og menyer på bokmål. Stemmeskuespillet er uendret. Dette er en uoffisiell, AI-assistert fanoversettelse.
 
-**Spillutgave** · Steam · bygg 27202116<br>
-**Du trenger** · En separat spillkopi og Python 3.9 eller nyere.
+## Slik får du norsk i Steam
+
+1. Åpne [Norsk bokmål – Norwegian Translation](https://steamcommunity.com/sharedfiles/filedetails/?id=3859822237) og trykk **Abonner**.
+2. Vent til Steam er ferdig med nedlastingen. Start spillet på vanlig måte og sjekk at modden er aktiv.
+3. Velg **English** som tekstspråk. Start spillet på nytt hvis det allerede var åpent da du abonnerte.
+
+**Hvorfor English?** Språkpakken erstatter engelsk tekst mens modden er aktiv. Norsk vises derfor ikke som et eget språkvalg. Deaktiver modden eller avslutt abonnementet og start spillet på nytt for å få engelsk tilbake.
+
+Du trenger Steam-utgaven av spillet. Steam oppdaterer språkpakken automatisk. Du trenger verken Python, Modding Tools eller en egen starter.
 
 ![A Hat in Time – Filvalg og menyer på norsk](skjermbilde.png)
 
-## Slik kommer du i gang
+## Har du brukt ZIP-utgaven?
 
-1. Pakk ut ZIP-fila og åpne en terminal i den utpakkede mappa.
-2. Kjør `python3 velg.py "Kopi" installer`. Bytt ut `Kopi` med stien til mappa som inneholder `HatinTimeGame`. På Windows kan du bruke `py -3` i stedet for `python3`.
-3. Kjør `python3 velg.py "Kopi"` og velg **NOB** for norsk bokmål.
-4. [Start spillet med språkvelgeren](sprakvalg/TEST.md). Vanlig oppstart fra Steam bruker ikke språkvalget.
+Start det vanlige Steam-spillet uten den eksterne språkvelgeren. Fjern eventuelle egne `-LANGUAGE=NOB`-startvalg. Hvis du tidligere endret engelske spillfiler, gjenopprett originalene før du aktiverer Workshop-utgaven. Bruk bare én utgave om gangen.
+
+[Manuell ZIP-utgave v0.2.0](https://github.com/mortelil/a-hat-in-time-norsk/releases/download/v0.2.0/a-hat-in-time-norsk-v0.2.0.zip) · [Veiledning for ZIP-utgaven](sprakvalg/TEST.md)
+
+ZIP-utgaven krever en separat spillkopi av Steam-bygg 27202116 og Python 3.9 eller nyere. Der velger du **NOB** i språkvelgeren.
 
 ## Hjelp og bidrag
 

@@ -1,3 +1,6 @@
-Installasjon og språkvalg
+Installer helst via Steam Workshop
+https://steamcommunity.com/sharedfiles/filedetails/?id=3859822237
 
-Se https://github.com/mortelil/a-hat-in-time-norsk#readme for veiledningen til språkvelgeren.
+Abonner, aktiver modden og velg English som tekstspråk.
+For manuell installasjon med språkvelger, se
+https://github.com/mortelil/a-hat-in-time-norsk/blob/main/sprakvalg/TEST.md

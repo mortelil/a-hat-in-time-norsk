@@ -29,3 +29,8 @@ original/
 !/sprakvalg/test.py
 !/sprakvalg/tillegg.json
 !/sprakvalg/velg.py
+!/workshop/
+!/workshop/README.md
+!/workshop/bygg.py
+!/workshop/test.py
+!/workshop/ikon.png

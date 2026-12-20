@@ -3,7 +3,10 @@ name: Teknisk feil
 about: Installasjon, visning eller avinstallasjon
 ---
 
-System, Python-versjon, spillbygg og oversettelsesversjon?
+Bruker du Steam Workshop eller ZIP? Hvilket system og spillbygg bruker du?
+
+Workshop: Er modden aktiv, og er tekstspråket English? Har du andre språkmods?
+ZIP: Hvilken Python-versjon og oversettelsesversjon bruker du?
 
 Hvor skjer feilen? Hvordan kan vi gjenskape den?
 
