@@ -1,0 +1,10 @@
+A Hat in Time på bokmål, v0.1.0 – forhåndsutgave for Steam-bygg 27202116
+Les README.md med et tekstprogram før du starter. Krever Python 3.9+.
+Bruk en separat kopi utenfor Steam. Behold originalen. Velg English.
+I mappa med den utpakkede pakken og kopien INT kjører du
+
+Linux / SteamOS: python3 NorskBokmal-27202116.pyz installer INT
+Windows: py -3 NorskBokmal-27202116.pyz installer INT
+
+Bytt installer med avinstaller for å angre. Behold .bokmal-27202116.
+Kun filtestet. Uoffisiell oversettelse uten garanti. Se LICENSE.

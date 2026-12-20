@@ -1,0 +1,14 @@
+{
+  "2 booths.ticket_booth0": "Vil du ha en metrobillett?",
+  "3 booths.sold_out0": "Takk for handelen!",
+  "6 helpdesk.help_desk0": "Hei! Trenger du en metroguide? Er du VIRKELIG bortkommen, viser den deg veien!",
+  "7 helpdesk.help_desk1": "[name]Tilgjengelighetsvalg[/name][br]Metroens åpne områder kan være innviklede å finne fram i! Vil du ha hjelp til å finne målet ditt, viser disse ledelinjene en tydelig vei å følge. Vil du utforske på egen hånd igjen, kan du slå dem av.",
+  "8 helpdesk.help_desk2": "Trenger du hjelp?",
+  "9 helpdesk.help_desk3": "Hva sier du, trenger du en guide?",
+  "10 helpdesk.guide_bought": "Vil du ha ledelinjer på eller av?",
+  "11 helpdesk.guide_enable": "Hjelp meg å finne veien!",
+  "12 helpdesk.guide_disable": "Jeg vil heller utforske!",
+  "13 helpdesk.guide_empty": "Vi er visst utsolgt. Beklager!",
+  "15 helpdesk.helpyes": "Ja, jeg vil ha en guide!",
+  "16 helpdesk.helpno": "Nei, jeg vil utforske!"
+}

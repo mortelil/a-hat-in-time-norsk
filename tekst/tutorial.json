@@ -1,0 +1,22 @@
+{
+  "2 buttonhelp.jumpdive": "I lufta for å hoppe lenger",
+  "3 buttonhelp.doublejump": "I lufta for å dobbelthoppe",
+  "4 buttonhelp.crawl": "Når du står stille, for å krabbe",
+  "5 buttonhelp.watersubmerge": "Dykk",
+  "6 buttonhelp.caught_struggle": "Vri deg løs",
+  "7 buttonhelp.first_person_goal": "Bruk [icon:hat] for å finne målet ditt!",
+  "8 buttonhelp.divecancel": "Under stupet for å avbryte",
+  "9 buttonhelp.trigger_ability": "For å bruke evnen til [icon:activehat]",
+  "10 buttonhelp.hat_swap": "For å bytte hatt",
+  "11 buttonhelp.umbrella_attack": "Angrip",
+  "12 buttonhelp.homingattack": "I lufta for å angripe nærmeste mål",
+  "13 buttonhelp.helper_ability_no_target": "Ikke noe spennende i nærheten ...",
+  "14 buttonhelp.smooch": "For å gi et kyss",
+  "15 buttonhelp.timestophat": "Bruk [icon:timestophat] for å få alt i nærheten til å gå saktere",
+  "16 buttonhelp.carry_too_much": "Forsiktig! Jo mer du bærer, jo mer vingler det!",
+  "17 buttonhelp.gp_emotewheel": "snakk med andre spillere på nett",
+  "19 buttonhelp.drop_carry": "Slipp",
+  "20 buttonhelp.throw_carry": "Kast",
+  "22 buttonhelp.DuplicateKey": "Du kan ikke bære to [icon:key] samtidig",
+  "25 placeholder.BetaHatSwapNotice0": "Trykk på [button:badgeswitch] for å bytte [icon:hat]![br]Trykk på [button:badge] for å bruke hattens evne."
+}

@@ -1,0 +1,16 @@
+{
+  "2 Input.NewAutoController": "Ny inndataenhet:",
+  "3 Input.ControllerDisconnect": "Kontrolleren er koblet fra. Koble den til igjen for å fortsette.",
+  "6 levels.Chapter": "Kapittel",
+  "7 levels.Act": "Akt",
+  "8 levels.MountainPeak": "Fjelltopp",
+  "9 levels.FreeRoamDesc": "Gjør akkurat som du vil",
+  "12 coop.SyncBusyWait0": "Venter på spiller 1!",
+  "13 coop.SyncBusyWait1": "Venter på spiller 2!",
+  "16 cheats.disallowed_outside_editor": "Utenfor redigeringsverktøyet",
+  "19 Console.OfflineMode": "Vil du spille frakoblet? Da er Xbox Live-funksjonene utilgjengelige, og dataene dine blir ikke lagret.",
+  "20 Console.FailedLogin": "Kan ikke logge på nå. Vent litt og prøv igjen.",
+  "21 Console.Yes": "Ja",
+  "22 Console.No": "Nei",
+  "25 Online.UnableToAwardOnlineItem": "Får ikke kontakt med Steam. Prøv igjen om et minutt."
+}

@@ -1,0 +1,22 @@
+{
+  "2 fluff.ticketcrow0": "Hallo der, medpassasjer. Hyggelig å møte deg. For første gang.",
+  "3 fluff.ticketcrow1": "Vi kråker vant alle billettene våre i et lotteri. Absolutt alle sammen. Utrolig flaks.",
+  "4 fluff.ticketcrow2": "Du kjøpte vel din på lovlig vis. Helt tilfeldig, hvor mange [icon:pon] betalte du?",
+  "5 fluff.ticketcrow3": "Interessant. [TicketPrice] [icon:pon] virker som en normal pris for cruisebilletter.",
+  "6 fluff.ticketcrow4": "Normal, og slett ikke i strid med kontoutskriften din.",
+  "8 fluff.destinationcrow0": "God kveld, medpassasjer. Jeg håper du nyter reisen.",
+  "9 fluff.destinationcrow1": "Vet du hvor dette cruiset går? Det sto på alle billettene våre, men skriften var utvisket.",
+  "10 fluff.destinationcrow2": "På alle sammen. Et svært usannsynlig uhell. Kan du minne oss på hvor vi skal?",
+  "11 fluff.destinationcrow3": "Å ja, selvfølgelig, [Destination]. Nå husker jeg det, jeg så det skrevet ned tidligere. På billetten min.",
+  "13 fluff.familycrow0": "Jeg har familie i [Destination]. Jeg er så glad for at det er dit vi skal.",
+  "14 fluff.familycrow1": "Det er jo derfor jeg dro på dette cruiset.",
+  "16 fluff.reviewcrow0": "Hva mener du med at vi ikke står på middagslista?",
+  "17 fluff.reviewcrow1": "Vi betalte nøyaktig [TicketPrice] [icon:pon] for billettene, akkurat som alle andre ekte passasjerer.",
+  "18 fluff.reviewcrow2": "Dette cruiset skal få en dårlig anmeldelse.",
+  "21 act2.missives0": "Vær så snill å levere disse helt vanlige, ukodede meldingene for meg.",
+  "22 act2.missives1": "Å. Takk for disse ordinære brevene, medpassasjer.",
+  "23 act2.missives2": "Kunne du levert disse for en medpassasjer?",
+  "24 act2.missives3": "Umerkelige meldinger? Til meg? Det skulle du da ikke!",
+  "25 act2.missives4": "Dette er, øh, bursdagskort. Til vennen min. Gi ham dem, er du snill.",
+  "26 act2.missives5": "Å. Gratulerer med dagen til meg. Takk, medpassasjer."
+}

@@ -1,0 +1,23 @@
+{
+  "2 internal.yes": "Å ja da!",
+  "3 internal.no": "Neeei!",
+  "5 internal.deckshard1": "Hei, det er jo ikke is! Det er en splint i drinken!",
+  "7 internal.smash0": "Hmm ... skaden er alvorlig. Den er i flere enn én bit, og det er fryktelig.",
+  "8 internal.smash1": "Kanskje du kan sette den sammen igjen hvis du finner de [hint]manglende splintene[/hint].",
+  "9 internal.smash2": "Det ser ut til å være én på hvert rom ...",
+  "11 internal.checkin0": "Da er du sjekket inn!",
+  "12 internal.checkin1": "Nå gjelder det å finne den tidsbrikken ...",
+  "14 internal.washingmachine0": "Noen startet vasken uten vaskemiddel! Du bør nok slenge litt oppi.",
+  "15 internal.washingmachine1": "Det var en tidsbrikkesplint blant klærne!",
+  "17 internal.restarauntshard1": "Under salaten – en splint fra tidsbrikken!",
+  "19 internal.slotmachine0": "Du får skikkelig gode vibber fra denne maskinen! Men du trenger noen sjetonger for å spille ...",
+  "20 internal.slotmachine1": "Du føler deg heldig ...",
+  "21 internal.slotmachine2": "Det satt en splint fast i maskinen!",
+  "24 act2.yes": "Å ja da!",
+  "25 act2.no": "Neeei!",
+  "28 docks.binocs0": "Wow! Skipet ser utrolig ut! Og trygt! Utrolig trygt, kan man si.",
+  "30 docks.crates0": "Etiketten på kassa sier 'PBR'. Hvem de enn er, er de flinke til å lage skinnende ting.",
+  "32 docks.seals0": "De ser ut til å ha det hyggelig! [br]Men de burde nok ikke være uten tilsyn.",
+  "35 fluff.leaflets0": "Det er en bunke brosjyrer for luksuriøse spabehandlinger! De er visst ikke inkludert i billettprisen.",
+  "37 fluff.clipboard0": "Du aner ikke hva noe av dette betyr, men håndskriften er overraskende god til å være fra en sel."
+}

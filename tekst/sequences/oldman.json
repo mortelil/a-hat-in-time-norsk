@@ -1,0 +1,14 @@
+{
+  "2 rainy_mafia.encounter0": "[shake]Å nei, romvesen kommer etter Mafia! Mafia ser romskip! [hint]Gjørmeslimmonstre[/hint] kommer når som helst![/shake]",
+  "4 rainy_mafia.hit0": "Hva i ... [scream]HÆ?![/scream]",
+  "5 rainy_mafia.hit1": "[shake]Det er ... [scream]DET ER SLIMETE ROMVESEN![/scream][/shake]",
+  "6 rainy_mafia.hit2": "[shake][scream]MAFIA SÅ ROMSKIP! MAFIA VISSTE DET HELE TIDEN! ROMVESEN INVADERER MAFIA![/scream][/shake]",
+  "7 rainy_mafia.hit3": "[shake][scream]AAAAH!![/scream][/shake]",
+  "9 rainy_mafia.HeartAttack0": "Pes ... pes ...",
+  "10 rainy_mafia.HeartAttack1": "La Mafia være i fred, monster! Her, hvis Mafia gir deg [icon:timepiece][timepiece]denne[/timepiece], går du da?",
+  "13 Spaceship.ModLevels0": "[shake][scream]AAAAH-[/scream][/shake] å, vent, det er deg! Lille, lille romvesen! Du er tilbake!",
+  "14 Spaceship.ModLevels1": "Mafia kan bo i romskipet, ja? Mafia kan lese privat post, ja? Lære hvordan romvesen tenker? Vær så snill!",
+  "15 Spaceship.ModLevels2": "Her er det så mye post, fra så fjerne steder! Når Mafia leser post, er det nesten som Mafia er der!",
+  "16 Spaceship.ModLevels3": "Her, kom og les post med Mafia! Sammen kan vi late som vi er på fjerne steder.",
+  "17 Spaceship.ModLevels4": "Velkommen tilbake, lille, lille romvesen! Kom og se på post med Mafia!"
+}
