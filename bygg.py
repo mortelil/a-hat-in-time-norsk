@@ -20,8 +20,7 @@ def pakk(filer):
         z.write('patch.py','__main__.py')
         z.writestr('data.json', json.dumps(filer, ensure_ascii=False))
     with zipfile.ZipFile(pakke, 'w', zipfile.ZIP_DEFLATED) as z:
-        for f in [patch,Path('LESMEG.txt'),Path('README.md'),Path('LICENSE'),
-                  Path('LICENSES/MIT.txt'),Path('LICENSES/CC0-1.0.txt')]:
+        for f in [patch,Path('LESMEG.txt'),Path('README.md'),Path('LICENSE')]:
             z.write(f, f.name if f==patch else str(f))
     with zipfile.ZipFile(pakke) as z:
         krav(z.testzip() is None, pakke)

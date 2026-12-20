@@ -16,7 +16,7 @@ if (src/'.bokmal-27202116').exists():
     sys.exit('Gammel patch eller sikkerhetskopi funnet. Bruk ren INT.')
 with tempfile.TemporaryDirectory(dir=her) as tmp:
     work = Path(tmp)
-    for name in ['bygg.py','patch.py','tekst','byggnummer.json','LICENSES','README.md','LICENSE','LESMEG.txt']:
+    for name in ['bygg.py','patch.py','tekst','byggnummer.json','README.md','LICENSE','LESMEG.txt']:
         (shutil.copytree if (repo/name).is_dir() else shutil.copyfile)(repo/name,work/name)
     subprocess.run([sys.executable,'bygg.py',str(src)],cwd=work,check=True)
     with zipfile.ZipFile(next((work/'dist').glob('*.pyz'))) as z:
@@ -65,7 +65,7 @@ with tempfile.TemporaryDirectory(dir=her) as tmp:
         with zipfile.ZipFile(her/'a-hat-in-time-norsk-v0.2.0.zip','w',zipfile.ZIP_DEFLATED) as z:
             for name in ['NorskBokmal.uc','bygg_sprak.py','velg.py','TEST.md','test.py','tillegg.json']:
                 z.write(her/name,name)
-            for name in ['LICENSE','LICENSES/MIT.txt','LICENSES/CC0-1.0.txt']:
+            for name in ['LICENSE']:
                 z.write(repo/name,name)
             z.write(her/'TEST.md','LESMEG.txt')
             z.writestr('data.json',json.dumps(info,ensure_ascii=False))
