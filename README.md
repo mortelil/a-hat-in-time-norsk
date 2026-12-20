@@ -16,13 +16,9 @@ Du trenger Steam-utgaven av spillet. Steam oppdaterer språkpakken automatisk. D
 
 ![A Hat in Time – Filvalg og menyer på norsk](skjermbilde.png)
 
-## Har du brukt ZIP-utgaven?
+## Manuell installasjon
 
-Start det vanlige Steam-spillet uten den eksterne språkvelgeren. Fjern eventuelle egne `-LANGUAGE=NOB`-startvalg. Hvis du tidligere endret engelske spillfiler, gjenopprett originalene før du aktiverer Workshop-utgaven. Bruk bare én utgave om gangen.
-
-[Manuell ZIP-utgave v0.2.0](https://github.com/mortelil/a-hat-in-time-norsk/releases/download/v0.2.0/a-hat-in-time-norsk-v0.2.0.zip) · [Veiledning for ZIP-utgaven](sprakvalg/TEST.md)
-
-ZIP-utgaven krever en separat spillkopi av Steam-bygg 27202116 og Python 3.9 eller nyere. Der velger du **NOB** i språkvelgeren.
+Du kan også [laste ned språkpakken som ZIP](https://github.com/mortelil/a-hat-in-time-norsk/releases/download/v0.2.0/a-hat-in-time-norsk-v0.2.0.zip) og følge [veiledningen for manuell installasjon](sprakvalg/TEST.md).
 
 ## Hjelp og bidrag
 
