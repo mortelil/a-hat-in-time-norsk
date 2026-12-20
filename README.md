@@ -7,6 +7,8 @@ Les dialog, dagbok og menyer på bokmål. Du velger språk i en egen starter ute
 **Spillutgave** · Steam · bygg 27202116<br>
 **Du trenger** · En separat spillkopi og Python 3.9 eller nyere.
 
+![A Hat in Time – Filvalg og menyer på norsk](skjermbilde.png)
+
 ## Slik kommer du i gang
 
 1. Pakk ut ZIP-fila og åpne en terminal i den utpakkede mappa.
